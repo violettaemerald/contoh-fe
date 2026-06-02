@@ -115,6 +115,7 @@ function Grid({ children }: { children: React.ReactNode }) {
 function TabSemuaBuku() {
   const { data, loading, error } = useAllBuku();
   if (loading) return <Loading />;
+  
   if (error) return <Err msg={error} />;
   
   if (!data.length) return <Empty msg="Tidak ada data buku." />;
